@@ -1,0 +1,92 @@
+:root{
+    --cor-fundo: #0a7600 ;
+    --cor-principal: #5b9a36 ;
+    --cor-secundaria: #259e0f; 
+    --cor-destaque: #88f38e;
+    --cor-texto: #D7F9FF;
+
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url("fundo.jpg"); /* nome da imagem */
+    background-size: cover;             /* cobre toda a tela */
+    background-repeat: no-repeat;       /* não repete a imagem */
+    background-attachment: fixed;       /* fundo fica fixo ao rolar */
+    background-position: center;        /* centraliza a imagem */
+}
+
+.caixa-principal{
+    background-color: var(--cor-principal);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    padding: 20px;
+    max-width: 600px;        /* largura máxima da caixa */
+    margin: 50px auto;       /* centraliza no meio da tela */
+    padding: 30px;           /* espaço interno */
+    background: rgba(31, 99, 4, 0.8); /* fundo branco semitransparente */
+    border-radius: 12px;     /* cantos arredondados */
+    text-align: center;      /* centraliza o conteúdo */
+}
+
+.caixa-perguntas {
+  margin-bottom: 20px;   /* espaço abaixo da pergunta */
+  font-size: 1.2rem;     /* aumenta tamanho da pergunta */
+  line-height: 1.5;      /* melhora espaçamento das linhas */
+}
+
+.caixa-alternativas {
+  display: flex;
+  flex-direction: column; /* coloca os botões em coluna */
+  gap: 15px;              /* espaço entre os botões */
+}
+
+.caixa-alternativas button {
+  padding: 15px 20px;     /* aumenta tamanho interno dos botões */
+  font-size: 1rem;        /* aumenta o texto */
+  border-radius: 10px;     /* arredonda os cantos */
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.caixa-alternativas button:hover {
+  background: #ddd;       /* efeito ao passar o mouse */
+}
+
+.caixa-principal h1 {
+  font-size: 2rem;    /* aumenta tamanho do título */
+  margin-bottom: 20px; /* espaço abaixo do título */
+}
+
+.caixa-principal p,
+.caixa-principal .caixa-perguntas,
+.caixa-principal .caixa-alternativas,
+.caixa-principal .caixa-resultado {
+  font-size: 1.2rem;  /* aumenta tamanho do texto */
+  margin-bottom: 30px; /* adiciona espaço entre os blocos */
+}
+
+h1{
+    color: var(--cor-destaque);
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: var(--cor-destaque);
+    color: var(--cor-principal);
+}
